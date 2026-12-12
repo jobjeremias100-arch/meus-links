@@ -1,18 +1,15 @@
 {
+  "id": "/meus-links/",
   "name": "Meus Links",
   "short_name": "Meus Links",
   "description": "Salve links com descrição e categoria",
-  "start_url": "/",
+  "start_url": "/meus-links/index.html",
+  "scope": "/meus-links/",
   "display": "standalone",
   "background_color": "#0f0f1a",
   "theme_color": "#1a1a2e",
   "orientation": "portrait",
   "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }
